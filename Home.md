@@ -2,6 +2,10 @@
 
 The Muse library models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser via Selenium / WebDriver. However, it is not limited to that use.
 
+If you want to build web automation tests, then this is a good place to be...particularly if:
+* I have outgrown simpler tools like SeleniumIDE or Selenium Builder
+* I can get locked into expensive commercial tools by proprietary data formats
+
 ## What do I get?
 
 Downloading this project yields command-line tools for running tests and test suites based on test configuration you provide (via hand-built files or the output of other tools, such as the Muse IDE.  LINK HERE!!!!

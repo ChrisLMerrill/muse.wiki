@@ -1,12 +1,14 @@
 # Muse test construction set
 
-The Muse library models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser via Selenium / WebDriver. However, it is not limited to that use.
+Muse models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser via Selenium / WebDriver. However, it is not limited to that use.
 
-If you want to build web automation tests, then this is a good place to be...particularly if:
-* tests should be developed primarily by testers, with custom coding by an automation engineer only when needed
-* re-use of test logic and ease-of-maintenance are important
-* complex test logic demands easy extensibility
-* proprietary data formats and silly licensing schemes are unacceptable
+If you want to build web automation tests, you should consider building with Muse if you think:
+* tests should be developed primarily by testers
+* writing code should an occasional option, rather than a constant necessity
+* a testing tool should be easy to extend with custom capabilities
+* building re-usable test logic aids productivity
+* long-term maintenance costs are important
+* proprietary data formats and rigid licensing schemes are unacceptable
 
 > Note: The Muse project is in early-access stages...which means it is still in heavy development and has limited coverage of the WebDriver API. See the API Coverage map.  !!!! LINK !!!
 

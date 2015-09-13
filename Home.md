@@ -14,12 +14,14 @@ Depends on what you want to do.
 
 ## I want to build tests
 
-If you want to use a rich, visual IDE, I recommend installing the Muse IDE, which bundles the Muse libraries. Take a look at the introduction, here.  !!! LINK !!!
+If you want to build and debug tests in a rich, visual IDE, I recommend installing the Muse IDE, which bundles the Muse libraries. Take a look at the introduction, here.  !!! LINK !!!
 
 If you want to work on the command line and build tests by hand in a text editor:
+
 1. download and unzip this distribution
 2. put the /bin folder on your path
 3. run muse in the examples folder, like this
+
 > muse run testsuite
 
 ## I want to develop custom steps or value sources

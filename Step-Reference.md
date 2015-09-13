@@ -7,9 +7,9 @@ For a description of the JSON format for a step, see the end of this page.
 # Step attributes
 
 A step contains
-* type
-* zero or more named value sources (parameters) 
-* metadata, including an optional description
+* type (required)
+* map of named value sources (parameters) 
+* metadata such as custom description (optional)
 
 # Step Reference Guide
 

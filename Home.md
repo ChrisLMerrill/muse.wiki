@@ -82,9 +82,9 @@ Steps may contain other steps. This allows grouping steps for readability or to 
 
 ## Value Sources
 
-Steps parameters are provided by one or more value sources. Similar to steps, value sources may be very simple, such as a constant or state variable. Or they invoke more complex logic, such as extracting the source of a web page from WebDriver. In this example, the source for the _condition_ parameter of a _verify_ step is a _less than_ condition source, which contains two sub-sources - the _left_ and _right_ operands to the comparison.
+Step parameters are provided by one or more value sources. Similar to steps, value sources may be very simple, such as a constant or state variable. Or they invoke more complex logic, such as extracting the source of a web page from WebDriver. In this example, the source for the _condition_ parameter of a _while_ step is a _less than_ condition source, which contains two sub-sources - the _left_ and _right_ operands to the comparison.
 
-    { "step" : { "type": "compound",
+    { "step" : { "type": "while",
       "sources": {
         "condition" : { "type": "lessthan",
           "sourceMap": {

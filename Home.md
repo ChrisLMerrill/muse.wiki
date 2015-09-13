@@ -43,16 +43,18 @@ Download this distribution and read the Deploying Muse Tests guide.   !!!! LINK 
 
 ## Project Goals
 
-Top design goals are:
+To understand what follows, it is valuable to understand the goals of the project:
 * Support higher-level tooling designed to reduce the difficulty of test construction while encouraging re-use and decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
 * Easily extended via Java (and eventually Javascript and other JVM languages)
 * Open text formats and file layouts are friendly to version control systems
 * Command-line interfaces are compatible with agile processes and continuous-integration build systems
 * free and open with business-friendly Apache2 license
 
+## Tests
+
 Tests are modeled as a series of steps. A step may perform a trivially simple operations, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
 
-This examples opens a browser and goes to a URL:
+This test opens a browser and goes to a URL:
 
     {
     "type": "steppedtest",
@@ -70,7 +72,7 @@ This examples opens a browser and goes to a URL:
       }
     }
 
-That is not very concise, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be simple, flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. Which is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how the Muse library works. 
+That is not very concise, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. And human-readable (and fixable) in a pinch. Unless you love working in JSON in a text editor (more power to you!), look to higher-level tools for test development. This is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how the Muse library works. 
 
 > Note: while JSON (via the Jackson library) is the default format, parsing of project resources happens in a extensible factory layer. Support for other formats is expected - for example: CSV or ODS formats for providing test parameters in a row-and-column tabular format.
 

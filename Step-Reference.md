@@ -2,14 +2,14 @@ A _Step_ is the basic unit of function in a test. A test executes one or more st
 
 If any steps in a test fail, the test fails.
 
-Read about the [JSON format](#json) for a step for more details.
-
 # Step attributes
 
 A step contains
 * type (required)
 * map of named value sources (parameters) 
 * metadata such as custom description (optional)
+
+Read about the [JSON format](#json) for a step for more details.
 
 # Step Reference Guide
 

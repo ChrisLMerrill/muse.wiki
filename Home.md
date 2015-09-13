@@ -1,15 +1,45 @@
 # Muse test construction set
 
-Muse models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser via Selenium / WebDriver. However, it is not limited to that use.
+The Muse library models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser via Selenium / WebDriver. However, it is not limited to that use.
+
+## What do I get?
+
+Downloading this project yields command-line tools for running tests and test suites based on test configuration you provide (via hand-built files or the output of other tools, such as the Muse IDE.  LINK HERE!!!!
+
+This distribution is also what you want for running tests on your build / CI server.
+
+## Project Goals
 
 Top design goals are:
-* Increase re-use and decrease long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
-* Easy extensibility via Java (and Javascript...soon)
+* Support higher-level tooling designed to reduce the difficulty of test construction while encouraging re-use and decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
+* Easily extended via Java (and eventually Javascript and other JVM languages)
 * Open text formats and file layouts are friendly to version control systems
 * Command-line interfaces are compatible with agile processes and continuous-integration build systems
-* Business-friendly Apache2 license for peace-of-mind
+* free and open with business-friendly Apache2 license
 
-# Modeling test logic
+# How do I get started?
+
+Depends on what you want to do.
+
+## I want to build tests
+
+If you want to use a rich, visual IDE, I recommend installing the Muse IDE, which bundles the Muse libraries. Take a look at the introduction, here.  !!! LINK !!!
+
+If you want to work on the command line and build tests by hand in a text editor:
+1. download and unzip this distribution
+2. put the /bin folder on your path
+3. run muse in the examples folder, like this
+> muse run testsuite
+
+## I want to develop custom steps or value sources
+
+Download either this distribution or the Muse IDE and then read the Developing Custom Steps guide.  !!! LINK !!!
+
+## I want to run my tests in our build system, test harness or CI server.
+
+Download this distribution and read the Deploying Muse Tests guide.   !!!! LINK !!!
+
+# How does it work?
 
 Tests are modeled as a series of steps. A step may perform a trivially simple operations, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
 
@@ -31,7 +61,7 @@ This examples opens a browser and goes to a URL:
       }
     }
 
-That is not very concise, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be simple, flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. Which is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how it works. 
+That is not very concise, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be simple, flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. Which is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how the Muse library works. 
 
 > Note: while JSON (via the Jackson library) is the default format, parsing of project resources happens in a extensible factory layer. Support for other formats is expected - for example: CSV or ODS formats for providing test parameters in a row-and-column tabular format.
 
@@ -39,11 +69,9 @@ That is not very concise, is it? Why would you want to write this instead of a n
 
 Steps may contain other steps. This allows grouping steps for readability or to create reusable functions (complete with parameter passing and isolated variable scope). It also allows for conditionals and looping.
 
-Steps are configured with one or more value sources. Similar to steps, value sources may be very simple, such as a constant or state variable. Or they invoke more complex logic, such as extracting the source of a web page from WebDriver.
-
 ## Value Sources
 
-Value sources may wrap primitive values (string, integer, boolean) or logic combined with other sources. In this example, the source for a verify step is a 'less than' condition source, which contains two sub-sources - the left and right operands to the comparison.
+Steps parameters are provided by one or more value sources. Similar to steps, value sources may be very simple, such as a constant or state variable. Or they invoke more complex logic, such as extracting the source of a web page from WebDriver. In this example, the source for the _condition_ parameter of a _verify_ step is a _less than_ condition source, which contains two sub-sources - the _left_ and _right_ operands to the comparison.
 
     { "step" : { "type": "compound",
       "sources": {
@@ -55,6 +83,4 @@ Value sources may wrap primitive values (string, integer, boolean) or logic comb
         }
       }
     }
-
-
 

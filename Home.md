@@ -24,7 +24,7 @@ Depends on what you want to do.
 
 If you want to build and debug tests in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the introduction, here.  !!! LINK !!!
 
-Also, see the [[Step Reference Guide|Step-Reference]]
+Also, see the [[Step Reference Guide|Step-Reference]] and [[Value Source Reference Guide|Value-Source-Reference]].
 
 If you want to work on the command line and build tests by hand in a text editor:
 

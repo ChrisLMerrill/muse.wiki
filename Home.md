@@ -6,7 +6,7 @@ If you want to build web automation tests, then this is a good place to be...par
 * tests should be developed primarily by testers, with custom coding by an automation engineer only when needed
 * re-use of test logic and ease-of-maintenance are important
 * complex test logic demands easy extensibility
-* proprietary data formats are unacceptable
+* proprietary data formats and silly licensing schemes are unacceptable
 
 > Note: The Muse project is in early-access stages...which means it is still in heavy development and has limited coverage of the WebDriver API. See the API Coverage map.  !!!! LINK !!!
 
@@ -22,7 +22,7 @@ Depends on what you want to do.
 
 ## I want to build tests
 
-If you want to build and debug tests in a rich, visual IDE, I recommend installing the Muse IDE, which bundles the Muse libraries. Take a look at the introduction, here.  !!! LINK !!!
+If you want to build and debug tests in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the introduction, here.  !!! LINK !!!
 
 If you want to work on the command line and build tests by hand in a text editor:
 
@@ -49,11 +49,11 @@ To understand what follows, it is valuable to understand the goals of the projec
 * Easily extended via Java (and eventually Javascript and other JVM languages)
 * Open text formats and file layouts are friendly to version control systems
 * Command-line interfaces are compatible with agile processes and continuous-integration build systems
-* free and open with business-friendly Apache2 license
+* Free and open with business-friendly Apache2 license
 
 ## Tests
 
-Tests are modeled as a series of steps. A step may perform a trivially simple operations, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
+Tests are modeled as a series of steps. A step may perform a trivially simple operation, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
 
 This test opens a browser and goes to a URL:
 
@@ -96,6 +96,6 @@ Step parameters are provided by one or more value sources. Similar to steps, val
       }
     }
 
-There are a few other test artifacts that must be configured, such as tests, test suites, macros, functions, browser configurations, browser providers, but the above are where you will spend the majority of your time. 
+There are a few other test artifacts that must be configured, such as tests, test suites, macros, functions, browser configurations and browser providers. Steps and Value Sources are where you will spend the majority of your time. 
 
 Docs yet to be written will explain those other artifacts...until then, see the examples folder.

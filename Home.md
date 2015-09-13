@@ -34,7 +34,7 @@ If you want to work on the command line and build tests by hand in a text editor
 
 ## I want to develop custom steps or value sources
 
-Download either this distribution or the Muse IDE and then read the Developing Custom Steps guide.  !!! LINK !!!
+Download either this distribution or the Muse IDE and then read the [[Developing Custom Steps|Developing-Custom-Steps]] guide.
 
 ## I want to run my tests in our build system, test harness or CI server.
 

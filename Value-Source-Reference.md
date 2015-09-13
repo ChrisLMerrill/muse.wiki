@@ -1,9 +1,24 @@
-# JSON Format
+Simply put, a Value Source provides a value to something else.  Sources are used to:
+* configure behavior of steps
+* pass variables to a test
+* provide default values for test parameters
 
-TBD...describe the format
+For a description of the JSON format for a value source, see the end of this page.
 
-Put this at the bottom, but link to it from the top.
+# Value Source attributes
+
+A Value Source contains:
+* type (required)
+* primitive value (optional)
+* single sub-source (optional)
+* list of sub-sources (optional)
+* map of named sub-sources (optional)
 
 # Value Source Reference Guide
 
 TBD...list each value source, what it does and the parameters. They'll need to be grouped in some intelligent way for readability
+
+
+# JSON Format
+
+TBD...describe the format

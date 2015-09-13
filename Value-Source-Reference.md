@@ -3,7 +3,7 @@ Simply put, a Value Source provides a value to something else.  Sources are used
 * pass variables to a test
 * provide default values for test parameters
 
-For a description of the [JSON format]($json) for a value source, see the end of this page.
+Read about the the [JSON format](#json) for a value source for more details.
 
 # Value Source attributes
 

@@ -8,15 +8,6 @@ Downloading this project yields command-line tools for running tests and test su
 
 This distribution is also what you want for running tests on your build / CI server.
 
-## Project Goals
-
-Top design goals are:
-* Support higher-level tooling designed to reduce the difficulty of test construction while encouraging re-use and decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
-* Easily extended via Java (and eventually Javascript and other JVM languages)
-* Open text formats and file layouts are friendly to version control systems
-* Command-line interfaces are compatible with agile processes and continuous-integration build systems
-* free and open with business-friendly Apache2 license
-
 # How do I get started?
 
 Depends on what you want to do.
@@ -40,6 +31,15 @@ Download either this distribution or the Muse IDE and then read the Developing C
 Download this distribution and read the Deploying Muse Tests guide.   !!!! LINK !!!
 
 # How does it work?
+
+## Project Goals
+
+Top design goals are:
+* Support higher-level tooling designed to reduce the difficulty of test construction while encouraging re-use and decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
+* Easily extended via Java (and eventually Javascript and other JVM languages)
+* Open text formats and file layouts are friendly to version control systems
+* Command-line interfaces are compatible with agile processes and continuous-integration build systems
+* free and open with business-friendly Apache2 license
 
 Tests are modeled as a series of steps. A step may perform a trivially simple operations, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
 
@@ -84,3 +84,6 @@ Steps parameters are provided by one or more value sources. Similar to steps, va
       }
     }
 
+There are a few other test artifacts that must be configured, such as tests, test suites, macros, functions, browser configurations, browser providers, but the above are where you will spend the majority of your time. 
+
+Docs yet to be written will explain those other artifacts...until then, see the examples folder.

@@ -7,9 +7,11 @@ If you want to build web automation tests, then this is a good place to be...par
 * complex test logic demand easy extensibility
 * proprietary data formats, leading to vendor lock-in, are unacceptable
 
+> Note: The Muse project is in early-access stages...which means it is still in heavy development and has limited coverage of the WebDriver API. See the API Coverage map.  !!!! LINK !!!
+
 ## What do I get?
 
-Downloading this project yields command-line tools for running tests and test suites based on test configuration you provide (via hand-built files or the output of other tools, such as the Muse IDE.  LINK HERE!!!!
+Downloading this project yields command-line tools for running tests and test suites based on test configuration you provide (via hand-built files or the output of other tools, such as the Muse IDE.  !!! LINK !!!
 
 This distribution is also what you want for running tests on your build / CI server.
 

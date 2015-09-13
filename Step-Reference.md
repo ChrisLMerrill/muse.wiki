@@ -1,9 +1,21 @@
-# JSON Format
+A _Step_ is the basic unit of function in a test. A test executes one or more steps. 
 
-TBD...describe the format
+If any steps in a test fail, the test fails.
 
-Put this at the bottom, but link to it from the top.
+For a description of the JSON format for a step, see the end of this page.
+
+# Step attributes
+
+A step contains
+* type
+* zero or more named value sources (parameters) 
+* metadata, including an optional description
 
 # Step Reference Guide
 
 TBD...list each step, what it does and the parameters. They'll need to be grouped in some intelligent way for readability
+
+
+# JSON Format
+
+TBD...describe the format

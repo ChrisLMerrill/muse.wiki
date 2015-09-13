@@ -3,8 +3,6 @@ Simply put, a Value Source provides a value to something else.  Sources are used
 * pass variables to a test
 * provide default values for test parameters
 
-Read about the [JSON format](#json) for a value source for more details.
-
 # Value Source attributes
 
 A Value Source contains:
@@ -13,6 +11,8 @@ A Value Source contains:
 * single sub-source (optional)
 * list of sub-sources (optional)
 * map of named sub-sources (optional)
+
+Read about the [JSON format](#json) for a value source for more details.
 
 # Value Source Reference Guide
 

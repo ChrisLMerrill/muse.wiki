@@ -105,7 +105,7 @@ Similar to steps, value sources may be very simple, such as a constant or state 
       }
     }
 
-There are a other test artifacts modeled in Muse:
+There are a other test assets modeled in Muse:
 
 * test suite
 * macro

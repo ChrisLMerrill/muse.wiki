@@ -32,10 +32,9 @@ Also, see the [[Step Reference Guide|Step-Reference]] and [[Value Source Referen
 If you want to work on the command line and build tests by hand in a text editor:
 
 1. download and unzip this distribution
-2. put the /bin folder on your path
-3. run muse in the examples folder, like this
+2. from a command-line, `cd` to the <muse>/examples folder and run muse like this:
 
-> muse run testsuite
+> ../bin/muse run testsuite
 
 ## I want to develop custom steps or value sources
 

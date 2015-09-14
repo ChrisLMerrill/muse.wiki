@@ -89,11 +89,11 @@ In addition, each step has a type (required) and optional named _value sources_ 
           } 
         }
 
-It is not a particularly concise or elegant format, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. it is human-readable (and fixable) in a pinch, but unless you love writing JSON in a text editor, you should look to higher-level tools for test development. This is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how Muse works. 
+It is not a particularly concise or elegant format, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. It is human-readable (and fixable) in a pinch, but unless you love writing JSON in a text editor, you should look to higher-level tools for test development. This is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how Muse works. 
 
 ## Value Sources
 
-Similar to steps, value sources may be very simple, such as a constant or state variable. Or they invoke more complex logic, such as extracting the source of a web page from WebDriver. In this example, the source for the _condition_ parameter of a _while_ step is a _less than_ condition source, which contains two sub-sources - the _left_ and _right_ operands to the comparison.
+Similar to steps, value sources may be very simple, such as a constant or state variable. Or they could invoke more complex logic, such as extracting the source of a web page from WebDriver. In this example, the source for the _condition_ parameter of a _while_ step is a _less than_ condition source, which contains two sub-sources - the _left_ and _right_ operands to the comparison.
 
     { "step" : { "type": "while",
       "sources": {
@@ -106,6 +106,13 @@ Similar to steps, value sources may be very simple, such as a constant or state 
       }
     }
 
-There are a few other test artifacts that must be configured, such as tests, test suites, macros, functions, browser configurations and browser providers. Steps and Value Sources are where you will spend the majority of your time. 
+There are a other test artifacts modeled in Muse:
 
-Docs yet to be written will explain those other artifacts...until then, see the examples folder.
+* test suite
+* macro
+* function
+* web page
+* browser configuration
+* browser provider
+
+For any of the above that are not links, docs have yet to be written...until then, see the examples folder.

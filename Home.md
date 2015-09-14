@@ -14,9 +14,10 @@ If you want to build web automation tests, you should consider building with Mus
 
 ## What do I get?
 
-Downloading this project gives you command-line tools for running tests and test suites based on test configuration files that you provide (either hand-built files or the output of other tools, such as the Muse IDE).  !!! LINK !!!
-
-This distribution is also what you want for running tests on your build / CI server.
+Downloading this project gives you:
+* integrate Muse tests into your build / CI server
+* convert SeleniumIDE tests into Muse tests
+* command-line tools for running Muse tests and test suites
 
 # How do I get started?
 

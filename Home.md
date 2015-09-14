@@ -81,7 +81,7 @@ Steps can be nested as deep as necessary to accomplish the test goals.
 
 As indicated above, steps may contain other steps. This allows grouping steps for readability or to create reusable functions (complete with parameter passing and isolated variable scope). It also allows for conditionals and looping.
 
-In addition, each step has a type (required) and optional named _value sources_ (aka parameters), to configure the behavior of the step. This example contains a single source (URL) and a type (go to URL).
+In addition, each step has a type (required) and optional named _value sources_ (aka parameters), to configure the behavior of the step. This example contains a type (goto-url) and a single source (URL).
 
         { "type": "goto-url",
           "sources": {

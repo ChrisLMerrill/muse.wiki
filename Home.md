@@ -8,7 +8,7 @@ If you want to build web automation tests, you should consider building with Mus
 * a testing tool should be easy to extend with custom capabilities
 * re-use of test logic and reducing replication are critical to controlling maintenance cost of test suites
 * test tools should fit well into agile development practices and CI build systems
-* proprietary data formats and rigid licensing schemes are unacceptable
+* open data formats and open-source solutions reduce risk
 
 > Note: The Muse project is in the early-access stage...which means it is still in heavy development and has limited coverage of the WebDriver API. See the API Coverage map.  !!!! LINK !!!
 

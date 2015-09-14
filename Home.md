@@ -1,6 +1,6 @@
 # Muse test construction set
 
-Muse models and executes tests assembled from individual steps (instead of code). The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
+Muse models and executes tests assembled from individual steps (modeled in data rather than code). The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
 
 If you want to build web automation tests, you should consider building with Muse if you think:
 * tests should be developed primarily by testers

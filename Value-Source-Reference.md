@@ -1,23 +1,47 @@
 Simply put, a Value Source provides a value to something else.  Sources are used to:
 * configure behavior of steps
-* pass variables to a test
+* pass parameters to a test
 * provide default values for test parameters
 
 # Value Source attributes
 
-A Value Source contains:
-* type (required)
-* primitive value (optional)
-* single sub-source (optional)
-* list of sub-sources (optional)
-* map of named sub-sources (optional)
+A Value Source is recursive - which means that it can contain other data sources.
+
+Every Value Source has a type - a string that uniquely identifies the type of Value Source. 
+
+In addition, each source could contain any, all or none of the following, depending on the type of source:
+* primitive value
+* single sub-source
+* list of sub-sources
+* map of named sub-sources
 
 Read about the [JSON format](#json) for a value source for more details.
 
 # Value Source Reference Guide
 
-TBD...list each value source, what it does and the parameters. They'll need to be grouped in some intelligent way for readability
 
+
+## Boolean
+
+A simple true/false value.
+
+**Type id:** boolean
+
+**Expression format:** true or false
+
+**Parameters**
+* primitive value: JSON true or false
+
+## String
+
+A simple string value.
+
+**Type id:** string
+
+**Expression format:** "abcdefghijklmnop"
+
+**Parameters**
+* primitive value: string of characters (in editor or JSON format)
 
 # <a name="json">JSON Format</a>
 

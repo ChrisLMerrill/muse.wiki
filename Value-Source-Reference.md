@@ -2,6 +2,7 @@
 
 Simply put, a Value Source provides a value to something else.  Sources are used to:
 * configure behavior of steps
+* configure behavior of other value sources
 * pass parameters to a test
 * provide default values for test parameters
 
@@ -48,16 +49,47 @@ Every Value Source has a type - a string that uniquely identifies the type of Va
 A Value Source is recursive - which means that it can contain other data sources. In the same way that [[Steps|Step-Reference]] use Value Sources to configure their behavior, Value Sources are configured using other Value Sources.
 
 In addition to the type, each source could contain any, all or none of the following, depending on the type of source:
+
 1. primitive value
 1. 'the' singular sub-source
 1. a list of sub-sources
 1. a map of named sub-sources
 
 The documentation will refer to sub-sources in one of three ways:
+
 1. An unqualified reference to the sub-source implies 'the' singular sub-source, listed #2 above
 1. A reference to the source list implies #3 above
 1. A mention of the "xyz" source or source "abc" refers to an element of #4 above
 
-# <a name="json">JSON Format</a>
+The documentation (should) describe which parameters a value source uses and how. If you find that the documentation is not sufficient, please open an issue on it.
 
-TBD...describe the format
+# JSON Format Examples
+
+## Primitive value
+
+As simple as it gets, this resolves to a string value:
+
+    {"type":"string", "value":"The quick brown fox..."}
+
+## Singular sub-source
+
+This variable value source uses the singular sub-source to determine the name of the variable to return. In this case, the sub-source is a string source.
+
+    {"type":"variable", "source":{"type":"string", "value":"var1"}}
+
+## Sub-source list
+
+The string concatenation source takes the source list and strings them together:
+
+    {"type":"concatenate", "sourceList":
+        [ {"type":"string", "value":"string #1"},
+          {"type":"string", "value":"string #2"} ] }
+
+## Sub-source map (named sources)
+
+The less than condition source uses the 'left' and 'right' named sources as its operands:
+
+    {"type":"lessthan": "sourceMap":
+        { "left":{"type":"integer", "value":123}
+          "right":{"type":"integer", "value":456} } }
+

@@ -48,10 +48,15 @@ Every Value Source has a type - a string that uniquely identifies the type of Va
 A Value Source is recursive - which means that it can contain other data sources. In the same way that [[Steps|Step-Reference]] use Value Sources to configure their behavior, Value Sources are configured using other Value Sources.
 
 In addition to the type, each source could contain any, all or none of the following, depending on the type of source:
-* primitive value
-* single sub-source
-* list of sub-sources
-* map of named sub-sources
+1. primitive value
+1. 'the' singular sub-source
+1. a list of sub-sources
+1. a map of named sub-sources
+
+The documentation will refer to sub-sources in one of three ways:
+1. An unqualified reference to the sub-source implies 'the' singular sub-source, listed #2 above
+1. A reference to the source list implies #3 above
+1. A mention of the "xyz" source or source "abc" refers to an element of #4 above
 
 # <a name="json">JSON Format</a>
 

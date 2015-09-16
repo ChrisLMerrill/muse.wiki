@@ -32,6 +32,30 @@ A simple true/false value.
 **Parameters**
 * primitive value: JSON true or false
 
+## Equals (=)
+
+Compares two integers or two strings. The result is a boolean.
+
+**Type id:** equals
+
+**Expression format:** {left} = {right} 
+
+**Parameters**
+* "left": the left operand
+* "right": the right operand
+
+## Greater Than (>)
+
+Compares two integers or two strings. The result is a boolean.
+
+**Type id:** greaterthan
+
+**Expression format:** {left} > {right} 
+
+**Parameters**
+* "left": the left operand
+* "right": the right operand
+
 ## Integer
 
 A simple integer value.
@@ -42,6 +66,18 @@ A simple integer value.
 
 **Parameters**
 * primitive value: integer in JSON files, a long in Java
+
+## Less Than (<)
+
+Compares two integers or two strings. The result is a boolean.
+
+**Type id:** lessthan
+
+**Expression format:** {left} < {right} 
+
+**Parameters**
+* "left": the left operand
+* "right": the right operand
 
 ## null
 

@@ -32,6 +32,17 @@ A simple true/false value.
 **Parameters**
 * primitive value: JSON true or false
 
+## Concatenate
+
+Concatenates a list of sources into a larger string. Sub-sources that resolve to non-string values will be converted to strings.
+
+**Type id:** concatenate
+
+**Expression format:** {1} + {2} + {3} + ...
+
+**Parameters**
+* list of sub-sources
+
 ## Equals (=)
 
 Compares two integers or two strings. The result is a boolean.
@@ -41,8 +52,8 @@ Compares two integers or two strings. The result is a boolean.
 **Expression format:** {left} = {right} 
 
 **Parameters**
-* "left": the left operand
-* "right": the right operand
+* {left} : the left operand
+* {right} : the right operand
 
 ## Greater Than (>)
 
@@ -53,8 +64,8 @@ Compares two integers or two strings. The result is a boolean.
 **Expression format:** {left} > {right} 
 
 **Parameters**
-* "left": the left operand
-* "right": the right operand
+* {left} : the left operand
+* {right} : the right operand
 
 ## Integer
 
@@ -76,8 +87,8 @@ Compares two integers or two strings. The result is a boolean.
 **Expression format:** {left} < {right} 
 
 **Parameters**
-* "left": the left operand
-* "right": the right operand
+* {left} : the left operand
+* {right} : the right operand
 
 ## null
 

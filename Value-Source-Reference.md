@@ -19,7 +19,7 @@ Read about the [JSON format](#json) for a value source for more details.
 
 # Value Source Reference Guide
 
-
+Listed alphabetically by the name displayed in the UI (typically the same as the id).
 
 ## Boolean
 
@@ -31,6 +31,28 @@ A simple true/false value.
 
 **Parameters**
 * primitive value: JSON true or false
+
+## Integer
+
+A simple integer value.
+
+**Type id:** integer
+
+**Expression format:** 12345
+
+**Parameters**
+* primitive value: integer in JSON files, a long in Java
+
+## null
+
+A null value.
+
+**Type id:** null
+
+**Expression format:** null
+
+**Parameters**
+* primitive value: the null value in JSON, a null reference in Java
 
 ## String
 

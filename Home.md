@@ -107,13 +107,4 @@ Similar to steps, value sources may be very simple, such as a constant or state 
       }
     }
 
-There are a other test assets modeled in Muse:
-
-* test suite
-* macro
-* function
-* web page
-* browser configuration
-* browser provider
-
-For any of the above that are not links, docs have yet to be written...until then, see the examples folder.
+There are many other test assets modeled in Muse, such as macros, functions, pages, browser. Learn more about them on the [[Test Assets|Test-Assets]] page.

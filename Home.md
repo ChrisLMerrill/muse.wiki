@@ -88,7 +88,7 @@ In addition, each step has a type (required) and optional named _value sources_ 
           } 
         }
 
-It is not a particularly concise or elegant format, is it? Why would you want to write this instead of a nice, concise, expressive language?  You probably wouldn't. I certainly would not. The format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. It is human-readable (and fixable) in a pinch, but unless you love writing JSON in a text editor, you should look to higher-level tools for test development. This is why the Muse IDE exists - to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how Muse works. 
+You might be thinking: this is not a particularly concise or elegant format. True...the format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. It is intended to be human-readable only in a pinch. The Muse IDE exists to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how Muse works. 
 
 ## Value Sources
 

@@ -49,10 +49,12 @@ Download this distribution and read the Deploying Muse Tests guide.   !!!! LINK 
 ## Project Goals
 
 To better understand what follows, it is worth taking a moment to explain the goals of the project:
-* Support higher-level tooling designed to reduce the difficulty of test construction while encouraging re-use and decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
-* Easily extended via Java (and eventually Javascript and other JVM languages)
-* Open text formats and file layouts are friendly to version control systems
-* Command-line interfaces are compatible with agile processes and continuous-integration build systems
+* Support higher-level tooling designed to reduce the difficulty of test construction 
+* Encourage re-use within test assets 
+* Decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
+* Easily extended via Java (and eventually Javascript)
+* Open text formats and file layouts friendly to version control systems
+* Command-line interfaces for convenient integration with agile processes and continuous-integration build systems
 * Free and open with business-friendly Apache2 license
 
 ## Tests

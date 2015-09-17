@@ -17,9 +17,15 @@ or
 
     gradlew.bat build
 
-The correct version of Gradle will be downloaded into the project and the 
+The correct version of Gradle will be downloaded into the project and used for the build.
 
 # How do I run it?
+
+It is a very standard Gradle Java multi-project, so if you are familiar with Gradle & Java, you already know what to do.
+
+To build Muse:
+
+    gradlew build
 
 The installDist command will build a distribution and install it in the /build/install folder
 

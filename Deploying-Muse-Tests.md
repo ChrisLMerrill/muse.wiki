@@ -16,3 +16,6 @@ If the command is not run from the project folder, you can add the path to the p
 
 
 # Jenkins Example
+
+
+![Jenkins configurations screenshot](JenkinsExample.png)

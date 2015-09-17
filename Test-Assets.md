@@ -35,6 +35,32 @@ There are several examples in the /examples folder of the distribution.
 
 # Test Suite
 
+A test suite makes it easy to run a group of tests sequentially with a single command. The simplest form of test suite simply contains the ids of the tests to run. This example comes from the muse /examples folder:
+
+    { "type": "suite_of_ids",
+      "testIds": [
+	"Test1",
+	"Test2",
+	"TestCallsMacroStep",
+	"TestUsesCustomJavaStep",
+	"TestUsesCustomJavaStepFromJar",
+	"FailingTest",
+	"Non-existent test" ] }
+
+There is another type of suite - a parameterized suite. It takes the id of a single test and an array of parameter sets to pass to the test.  The suite will run the test repeatedly with each of the parameter sets passed to it. This example runs test `demo6` with three different browsers:
+
+    { "type":"parameterized_test_suite",
+      "testId": "demo6",
+      "parameters": [
+        {"browser":"chrome", "provider":"local-provider"},
+        {"browser":"firefox", "provider":"local-provider"},
+        {"browser":"ie", "provider":"local-provider"}
+      ] }
+
+
+
+
+
 
 
 3. Macros & Functions

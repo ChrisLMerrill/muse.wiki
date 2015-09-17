@@ -1,1 +1,1 @@
-<find a list of all SeleniumIDE commands and fill it in here>
+(find a list of all SeleniumIDE commands and fill it in here)

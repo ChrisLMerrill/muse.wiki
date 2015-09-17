@@ -1,4 +1,4 @@
-# Muse test construction set
+# Muse test runner
 
 Muse executes tests assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
 

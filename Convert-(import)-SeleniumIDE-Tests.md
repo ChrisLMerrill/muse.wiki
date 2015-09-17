@@ -1,4 +1,6 @@
-Muse includes a command to convert a SeleniumIDE test into a Muse test. See the [[Selenium IDE Coverage|Selenium+IDE+Coverage]] page for more a list of supported and unsupported commands.
+Muse includes a command to convert a SeleniumIDE test into a Muse test. 
+
+Coverage of the SeleniumIDE commands is extremely limited at this time. See the [[Selenium IDE Coverage|Selenium+IDE+Coverage]] page for details.
 
     muse convert SeleniumIDEwork.html
     Conversion successful: SeleniumIDEwork.html ==> C:\MyProject\SeleniumIDEwork.json

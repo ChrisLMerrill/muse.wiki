@@ -10,7 +10,7 @@ If you want to build web automation tests, you should consider building with Mus
 * test tools should integrate easily into agile development practices and CI build systems
 * open data formats increase value and reduce risk
 
-> Note: The Muse project is in the early-access stage...which means it is still in heavy development and has limited coverage of the WebDriver API. See the API Coverage map.  !!!! LINK !!!
+> Note: The Muse project is in the early-access stage...which means it is still in heavy development and has limited coverage of the WebDriver API. See the [[API Coverage map|Selenium-WebDriver-API-Coverage]].
 
 ## What do I get?
 

@@ -35,6 +35,8 @@ Finally, assign a step and it's children
 
 There are several examples in the /examples folder of the distribution.
 
+Most of complexity of a test is in the steps it contains, so see the [[Step Reference|Step-Reference]] and [[Value Source Reference|Value-Source-Reference]] for more on configuring tests.
+
 # Test Suite
 
 A test suite makes it easy to run a group of tests sequentially with a single command. The simplest form of test suite simply contains the ids of the tests to run. This example comes from the muse /examples folder:

@@ -1,3 +1,5 @@
+# What are Test Assets?
+
 Test Assets are the things we create to run tests. They are files in the project folder. In the Muse codebase, they are also called project resources.
 
 # Test
@@ -76,6 +78,32 @@ This example shows a page with three elements:
         "submit" : {
           "locator" : { "type" : "element-id", "source" : { "value" : "wp-submit", "type" : "string" } } } } }
 
+# Browser Capabilities
 
-5. Browser Configuration
-6. WebDriver Provider
+This asset is used to create the DesiredCapabilites object that is passed to WebDriver when starting a browser. This example chooses any available Chrome browser:
+
+    { "type":"selenium-capabilities",
+      "capabilities": {
+        "browserName":"chrome",
+        "platform":"ANY",
+        "version":"ANY" } }
+
+# WebDriver Provider
+
+Used in conjunction with the Browser Capabilities, the WebDriver Provider tells Muse where to look for a WebDriver server. The two typical configurations are local and remote.
+
+This example configures local providers for the four common desktop browsers, along with paths to find the driver server executable needed for starting up the server (if needed).
+
+    { "type" : "webdriver-provider-list",
+      "providers" : [
+          { "type" : "firefoxdriver-provider"},
+          { "type" : "safaridriver-provider"},
+          { "type" : "chromedriver-provider", "pathToExe" : "C:\\PathToMy\\webdrivers\\chromedriver\\2.18\\chromedriver.exe"},
+          { "type" : "iexploredriver-provider", "pathToExe" : "C:\\PathToMy\\webdrivers\\iedriver\\2.47\\IEDriverServer64.exe" } ] }
+
+This example configures a remote WebDriver connection to a WebDriver grid:
+
+    { "type" : "webdriver-provider-list",
+      "providers" : [
+            { "type" : "remote-provider", "url" : "http://mygrid.com:4444/" } ] }
+

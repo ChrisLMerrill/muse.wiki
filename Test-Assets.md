@@ -57,13 +57,25 @@ There is another type of suite - a parameterized suite. It takes the id of a sin
         {"browser":"ie", "provider":"local-provider"}
       ] }
 
+# Macro & Function
+
+Macros and functions are custom steps developed for the project to allow re-use of the same test logic in multiple tests. They are declared much like a test: they have a type-id (`macro` or `function`) and a [[Step|Step-Reference]] but no `defaultVariables` parameter.  See the /examples folder.
+
+# Web Page
+
+A Web Page contains a map of elements (by name) with a corresponding value source that locates the element on the page. By using a page-element source (referencing this page/element pair) to locate the element, the element can be used in multiple tests without duplicating the element source. Later, when that element source needs to be changed, it can be changed in one place to affect all tests.
+
+This example shows a page with three elements:
+
+    { "type" : "page",
+      "elements" : {
+        "username" : {
+          "locator" : { "type" : "element-name", "source" : { "value" : "log", "type" : "string" } } ,}
+        "password" : {
+          "locator" : { "type" : "element-name", "source" : { "value" : "pwd", "type" : "string" } } },
+        "submit" : {
+          "locator" : { "type" : "element-id", "source" : { "value" : "wp-submit", "type" : "string" } } } } }
 
 
-
-
-
-
-3. Macros & Functions
-4. Web Pages
 5. Browser Configuration
 6. WebDriver Provider

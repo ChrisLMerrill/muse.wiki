@@ -2,7 +2,7 @@
 
 Muse executes tests assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
 
-If you want to build web automation tests, you should consider building with Muse if you agree:
+If you want to build web automation tests, you should consider building with Muse if you agree with the Muse philosophy:
 * tests should be developed primarily by testers
 * writing code to automate tests should an occasional solution to sticky problems, rather than a constant necessity
 * a testing tool should be easy to extend with custom capabilities

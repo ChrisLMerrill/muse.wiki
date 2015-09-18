@@ -14,8 +14,8 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |back |
 | |forward |
 | |refresh |
-|>>> 20%| WebElement |
-| |clear |
+|>>> 33%| WebElement |
+| X |clear |
 | X |click |
 | |findElement |
 | |findElements |
@@ -29,7 +29,7 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |isEnabled |
 | |isSelected |
 | X |sendKeys |
-| |submit |
+| X |submit |
 |>>> 57%|By |
 | |ClassName |
 | X |CssSelector |

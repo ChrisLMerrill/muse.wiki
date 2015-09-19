@@ -1,12 +1,12 @@
 # Why?
 
-Custom extensions give Muse with additional capabilities. Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
+Is Muse missing something you need to get your testing done?  No problem...Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
 
 # Development environment requirements and setup
 
 The examples folder is setup for developing custom steps, complete with Gradle build support. You can replicate that in your own project.
 
-Run `gradlew build` to build the example extensions.
+Run `gradlew build` in the `/examples` folder to build the example extensions.
 
 # How to deploy the custom extension?
 
@@ -26,9 +26,9 @@ The `/examples` folder contains an environment for building custom extensions re
 
 After you understand the examples, the best way to learn more is to look at the source of existing implementations.
 
-For Selenium / WebDriver extensions, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
+For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
 
-For non-Selenium specific extensions, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
+For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
 
 Note the extensive use of annotations: These provide seamless, automatic integration to the Muse UI -- command-line output, reports and the Muse IDE.
 

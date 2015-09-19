@@ -5,7 +5,7 @@
 
 # How to get it
 
-Clone the Muse repository. The link is on the right size of main page for the Muse project. 
+Clone the Muse repository. The link is on the right side of main page for the Muse project. 
 
 # How to build it
 
@@ -23,31 +23,30 @@ The correct version of Gradle will be downloaded into the project and used for t
 
 It is a very standard Gradle Java multi-project, so if you are familiar with Gradle & Java, you already know what to do.
 
-To build Muse:
+To build Muse, invoke the Gradle wrapper with the `clean` (optional) and `build` tasks:
 
-    gradlew build
+    gradlew clean build
 
-The installDist command will build a distribution and install it in the /build/install folder
+This will build all 4 sub-projects, build javadoc, run unit tests and assemble the Muse distribution. You will find the output (classes, lib, javadoc, junit report) in the `build` folder of each sub-project. The full distribution is in the top-level build folder.
+
+The `installDist` task will build a distribution and install it in the /build/install folder
 
     gradlew installDist
 
 From there, you can run `muse` or `muse.bat` from the /bin folder.
 
-# Where is XYZ?
+# Where is (thing)?
 
 The Muse project is divided into 4 sub-projects:
 
-* core
-* commandline
-* selenium
-* seleniumide
+**core** contains most of the goodies that are not specific to Selenium / WebDriver. This includes project I/O, data models, test runners and events as well as the built-in steps and value sources.
 
-Anything specific to Selenium / WebDriver will be in the selenium project.
+**commandline** contains the launcher for the command-line interface. The individual commands, however, are in their related packages and registered as services that the Launcher finds via the Java Service API.
 
-Support for importing SeleniumIDE tests is in the seleniumide project.
+**selenium** Everything specific to the Selenium 2 / WebDriver APIs.
 
-Most everything else is in core.
+**seleniumide** contains support for converting SeleniumIDE tests into Muse tests.
 
-The commandline project contains support for the CLI, but commands are implemented in their related sub-projects, so you probably won't need to work in commandline.
+#How do I contribute my changes?
 
-If you can't find what you need, open an issue and I'll try to answer quickly.
+Send me a pull request with your changes and new/updated unit tests.

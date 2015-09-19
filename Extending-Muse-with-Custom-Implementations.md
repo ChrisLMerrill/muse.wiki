@@ -1,14 +1,14 @@
 # Why?
 
-Custom steps are developed to extends Muse with additional capabilities. The only difference between a custom step developed by you (or someone else) and most of the steps included with Muse is that they aren't included with Muse (yet...we encourage contributions of steps that will be useful to others!).
-
-The steps included with Muse do not have any special powers - anything they can do, you can do in your custom steps. Let's take a look.
+Custom steps and value sources can be developed to extends Muse with additional capabilities. Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
 
 # Development environment requirements and setup
 
-The examples folder is setup for developing custom steps, complete with Gradle build support. I recommend replicating that in your own project to get started. 
+The examples folder is setup for developing custom steps, complete with Gradle build support. You can replicate that in your own project.
 
-# How to deploy the custom step?
+Run `gradlew build` to build the example extensions.
+
+# How to deploy the custom extension?
 
 After building, classes that appear in the `(project)/build/classes folder `(and jars in the `(project)/build/lib folder`) will automatically be loaded when Muse opens the project.
 
@@ -18,7 +18,12 @@ Typically you should not include the `build` folder output in your VCS system, b
 
 # Examples
 
-The best way to learn how to build a custom step or value source is to look at the source of an existing one that is similar.
+The `/examples` folder contains an environment for building custom extensions ready to build and deploy. I recommend:
+1. run the examples build 
+2. change one of the examples, rebuild and run, to ensure your changes are being loaded
+3. start writing your own extensions
+
+The best way to learn how to write an extension is to look at the source of an existing one that is similar.
 
 For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
 

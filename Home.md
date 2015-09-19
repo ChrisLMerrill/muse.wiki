@@ -38,7 +38,7 @@ If you want to work on the command line and build tests by hand in a text editor
 
 ## I want to develop custom steps or value sources
 
-Download either this distribution or the Muse IDE and then read the [[Developing Custom Steps|Developing-Custom-Steps]] guide.
+Download either this distribution or the Muse IDE and then read the [[Extending Muse|Extending-Muse]] guide.
 
 ## I want to run my tests in our build system, test harness or CI server.
 
@@ -107,4 +107,4 @@ Similar to steps, value sources may be very simple, such as a constant or state 
       }
     }
 
-There are many other test assets modeled in Muse, such as macros, functions, pages, browser. Learn more about them on the [[Test Assets|Test-Assets]] page.
+There are many other test assets modeled in Muse, such as macros, functions, pages, browser. Learn more about them on the [[More Test Assets|More-Test-Assets]] page.

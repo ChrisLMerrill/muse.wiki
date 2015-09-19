@@ -6,12 +6,24 @@ The steps included with Muse do not have any special powers - anything they can 
 
 # Development environment requirements and setup
 
-TBD...
+The examples folder is setup for developing custom steps, complete with Gradle build support. I recommend replicating that in your own project to get started. 
 
 # How to deploy the custom step?
 
-TBD...
+After building, classes that appear in the `(project)/build/classes folder `(and jars in the `(project)/build/lib folder`) will automatically be loaded when Muse opens the project.
 
-# Example
+Typically you should not include the `build` folder output in your VCS system, but in this case, 
 
-TBD...
+!!TODO!! - what's the most convenient way to deploy?  Don't want to double-load classes from classes folder and jars.
+
+# Examples
+
+The best way to learn how to build a custom step or value source is to look at the source of an existing one that is similar.
+
+For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
+
+For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
+
+Note the extensive use of annotations: These provide seamless, automatic integration to the Muse UI -- command-line output, reports and the Muse IDE.
+
+Be sure to include a unique `@MuseTypeId("...")`. This uniquely identifies your new step or source type within the project. To prevent future collisions with built-in Muse implementations, prefix your IDs with a unique identifier e.g. @MuseTypeId("com.widgetco.MyCustomStep").

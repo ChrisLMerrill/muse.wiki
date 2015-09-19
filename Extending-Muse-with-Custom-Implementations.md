@@ -1,6 +1,6 @@
 # Why?
 
-Custom steps and value sources can be developed to extends Muse with additional capabilities. Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
+Custom extensions give Muse with additional capabilities. Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
 
 # Development environment requirements and setup
 
@@ -19,15 +19,16 @@ Typically you should not include the `build` folder output in your VCS system, b
 # Examples
 
 The `/examples` folder contains an environment for building custom extensions ready to build and deploy. I recommend:
+
 1. run the examples build 
 2. change one of the examples, rebuild and run, to ensure your changes are being loaded
 3. start writing your own extensions
 
-The best way to learn how to write an extension is to look at the source of an existing one that is similar.
+After you understand the examples, the best way to learn more is to look at the source of existing implementations.
 
-For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
+For Selenium / WebDriver extensions, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
 
-For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
+For non-Selenium specific extensions, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
 
 Note the extensive use of annotations: These provide seamless, automatic integration to the Muse UI -- command-line output, reports and the Muse IDE.
 

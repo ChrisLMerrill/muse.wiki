@@ -32,4 +32,4 @@ For steps and sources not related to Selenium, look in the `core` sub-project, i
 
 Note the extensive use of annotations: These provide seamless, automatic integration into the Muse Test Framework -- command-line help, test runner, reports and the Muse IDE.
 
-Be sure to include a unique `@MuseTypeId("...")`. This uniquely identifies your new step or source type within the project. To prevent future collisions with built-in Muse implementations, prefix your IDs with a unique identifier e.g. @MuseTypeId("com.widgetco.MyCustomStep").
+Be sure to include a unique `@MuseTypeId("...")`. This uniquely identifies your new step or source type within the project. To prevent future collisions with built-in Muse implementations, prefix your IDs with a unique identifier e.g. @MuseTypeId("com.mycompany.MyCustomStep").

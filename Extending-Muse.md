@@ -30,6 +30,6 @@ For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, 
 
 For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
 
-Note the extensive use of annotations: These provide seamless, automatic integration to the Muse UI -- command-line output, reports and the Muse IDE.
+Note the extensive use of annotations: These provide seamless, automatic integration into the Muse Test Framework -- command-line help, test runner, reports and the Muse IDE.
 
 Be sure to include a unique `@MuseTypeId("...")`. This uniquely identifies your new step or source type within the project. To prevent future collisions with built-in Muse implementations, prefix your IDs with a unique identifier e.g. @MuseTypeId("com.widgetco.MyCustomStep").

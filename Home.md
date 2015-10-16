@@ -42,7 +42,7 @@ Download either this distribution or the Muse IDE and then read the [[Extending 
 
 ## I want to run my tests in our build system, test harness or CI server.
 
-Download this distribution and read the Deploying Muse Tests guide.   !!!! LINK !!!
+Download this distribution and read the [[Deploying Muse Tests|Deploying-Muse-Tests]] guide.
 
 # How does Muse work?
 

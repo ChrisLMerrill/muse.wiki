@@ -1,6 +1,6 @@
 # Muse test runner
 
-Muse executes tests assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
+Muse executes a workflow assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
 
 If you want to build web automation tests, you should consider building with Muse if you agree:
 * tests should be developed primarily by testers

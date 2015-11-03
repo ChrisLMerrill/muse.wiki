@@ -1,4 +1,4 @@
-# Muse test runner
+# Muse Test Framework
 
 Muse executes a workflow assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
 

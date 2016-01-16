@@ -6,7 +6,7 @@
 
 [Examples 0.1](https://museide.s3.amazonaws.com/releases/muse-examples-0.1.zip)
 
-Open the readme for descriptions of the examples.
+Unzip the examples distribution and open EXAMPLES.html for descriptions.
 
 # Visual test building and execution UI
 

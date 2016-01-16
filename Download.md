@@ -10,4 +10,4 @@ Unzip the examples distribution and open EXAMPLES.html for descriptions.
 
 # Visual test building and execution UI
 
-[MuseIDE](http://ide4selenium.com) is a visual UI for building and running tests using the Muse Test Framework. Note that it includes the Muse packages, so only the [MuseIDE](http://ide4selenium.com)download is needed.
+[MuseIDE](http://ide4selenium.com) is a visual UI for building and running tests using the Muse Test Framework. Note that it includes the Muse packages, so only the [MuseIDE](http://ide4selenium.com) download is needed.

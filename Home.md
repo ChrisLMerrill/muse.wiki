@@ -90,7 +90,7 @@ In addition, each step has a type (required) and optional named _value sources_ 
           } 
         }
 
-You might be thinking: this is not a particularly concise or elegant format. True...the format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. It is intended to be human-readable only in a pinch. The Muse IDE exists to build, execute and debug tests in a rich visual environment. But I digress...back to the description of how Muse works. 
+Note: this format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. Human readability was a minor concern.
 
 ## Value Sources
 

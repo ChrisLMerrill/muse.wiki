@@ -52,7 +52,7 @@ A step contains 3 components:
 
 # JSON Format Example
 
-In this example, the Set Variable step uses two sources (the name of the variable and the value) and also has a custom description configured.
+In this example, the Store Variable step uses two sources (the name of the variable and the value) and also has a custom description configured.
 
     {
     "type":"store-variable", 

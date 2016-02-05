@@ -42,22 +42,23 @@ You can also get the full description of all available steps, by adding the -v (
 
 # How do I configure a step?
 
-A step contains
-* type (required)
-* map of named value sources (parameters) 
-* metadata, such as custom description (optional)
+A step contains 3 components:
 
-The type determines which step type to run. The map of value sources are the parameters that control the behavior of the step or the data the step will operate on. You could think of these as the parameters to a function.
+**Type** determines which step type to run. It is required.
 
-The metadata contains data that has no effect on the operation of the step. For example, a description to show in the logs instead of the default description.
+**Map of value sources** is the parameter list that controls the behavior of the step or the data the step will operate on. You could think of these as the parameters to a function. These may be required or optional, depending on the step.
+
+**Metadata** contains data that has no effect on the operation of the step. For example, a description to show in the logs instead of the default description. It is optional
 
 # JSON Format Example
 
 In this example, the Set Variable step uses two sources (the name of the variable and the value) and also has a custom description configured.
 
-    {"type":"store-variable", "sources":
-        {"name":{"type":"string", "value":"var1"},
-         "value":"type":"integer", "value":0 }},
-        "metadata":{ "description":"Initialize the counter" } }
+    {
+    "type":"store-variable", 
+    "sources": {"name":{"type":"string", "value":"var1"},
+                "value":{"type":"integer", "value":0 }},
+    "metadata":{ "description":"Initialize the counter" } 
+    }
 
 

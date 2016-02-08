@@ -35,6 +35,7 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | X |CssSelector |
 | X |Id |
 | X |LinkText |
+| X |Name |
 | |PartialLinkText |
 | |TagName |
 | X |XPath |

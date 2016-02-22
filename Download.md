@@ -3,6 +3,4 @@ Downloads of a binary distribution of this project, as well as examples and a GU
 [http://ide4selenium.com/#/download](http://ide4selenium.com/#/download)
 
 
-### Versioning
-
-The Muse project uses [Semantic Versioning](http://semver.org/).
+**Version numbers** - The Muse project will strive to adhere the to [Semantic Versioning](http://semver.org/) practice.

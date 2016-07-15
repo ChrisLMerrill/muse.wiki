@@ -14,7 +14,7 @@ Muse was designed with these principles in mind:
 
 ## What do I get?
 
-[Downloading the distribution](Download) gives you the ability to:
+[Downloading the distribution](http://ide4selenium.com/#/download) gives you the ability to:
 * integrate Muse tests into your build / CI server
 * convert SeleniumIDE tests into Muse tests
 * run Muse tests and test suites from a command-line interface

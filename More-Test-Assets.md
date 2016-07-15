@@ -51,7 +51,9 @@ A test suite makes it easy to run a group of tests sequentially with a single co
 	"FailingTest",
 	"Non-existent test" ] }
 
-There is another type of suite - a parameterized suite. It takes the id of a single test and an array of parameter sets to pass to the test.  The suite will run the test repeatedly with each of the parameter sets passed to it. This example runs test `demo6` with three different browsers:
+## Parameterized test suite
+
+This type of suite takes the id of a single test and an array of parameter sets to pass to the test.  The suite will run the test repeatedly with each of the parameter sets passed to it. This example runs test `demo6` with three different browsers:
 
     { "type":"parameterized_test_suite",
       "testId": "demo6",

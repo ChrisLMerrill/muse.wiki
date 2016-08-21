@@ -84,7 +84,7 @@ This example shows a page with three elements:
 
 # Variable List
 
-A list of name/value pairs that can be used to inject parameters into a test, via the test execution context.
+A list of name/value pairs that can be used to inject parameters into a test, via variables in the execution context.
 
 In this example, the list provides two parameters for a test: username and password. The username and password can then be accessed as a context variable by any step or value source. This allows the username and password to exist in a single place. When it changes, there is only one place to update for all tests.
 

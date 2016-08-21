@@ -93,6 +93,17 @@ In this example, the list provides two parameters for a test: username and passw
             "username" : { "type" : "string", value : "bob" },
             "password" : { "type" : "string", value : "abc123" } } } 
 
+# Context Initializers
+
+A context initializer sets variables in the execution context prior to beginning a test.
+
+Configuration of a context initializer currently supports injecting values from a Variable List (called a Variable List Initializer). Each of these can also have a value source attached: this source must evaluate to _true_ for the list variables to be applied to the context. In this example, the _project-vars_ variable list is always applied to a test:
+
+    { "type" : "context-initializers",
+      "variableListInitializers" : [
+  	  { "variableListId" : "project-vars",
+  	    "includeCondition" : { "value" : true, "type" : "boolean" } } ] }
+
 # Browser Capabilities
 
 This asset is used to create the DesiredCapabilites object that is passed to WebDriver when starting a browser. This example chooses any available Chrome browser:

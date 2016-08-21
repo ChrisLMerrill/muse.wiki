@@ -16,9 +16,31 @@ To provide a custom system variable in a project, implement the SystemVariablePr
 
 ## Environment
 
-The Environment system variable (_env_) provides access to the local environment. The properties on this variable include:
+The environment system variable (_env_) provides access to the local environment. The properties on this variable include:
 
 1. vars - a name/value pair mapping of the environment variables provided by the parent process
 2. props - a name/value pair mapping of the Java properties (System.getProperties())
 3. username - the username (as passed as a Java system property _user.name_
 4. hostname - the username (as passed as an environment variable: _COMPUTERNAME_ on Windows, _HOSTNAME_ on linux
+
+With the _vars_ and _props_ properties of the _env_ variable, individual values can be accessed with a Property Source.
+
+As an example, accessing the _user_ name java property within the _env_ system variable requires a doubly-nested property source wrapping the _env_ system variable:
+
+    { "type" : "property", "sourceMap" : {
+        "name" : { "value" : "user.name", "type" : "string" },
+        "target" : { "type" : "property", "sourceMap" : {
+          "name" : { "value" : "props", "type" : "string" },
+          "target" : { "type" : "sysvar", "source" : 
+            { "value" : "env", "type" : "string" } } } } } }
+
+## Test
+
+When running within the context of a MuseTest, the _test_ variable is available. The properties available from the test variable are:
+
+1. id - the resource id of the test in the project
+2. tags - a list of tags that have been applied to the test
+
+## Variable List Id
+
+When running within a ContextInitializer, the _varlistid_ variable provides the id of the variable list currently under consideration. See the ContextInitalizer documentation for an example of usage.

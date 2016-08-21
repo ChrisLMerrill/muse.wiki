@@ -43,4 +43,4 @@ When running within the context of a MuseTest, the _test_ variable is available.
 
 ## Variable List Id
 
-When running within a ContextInitializer, the _varlistid_ variable provides the id of the variable list currently under consideration. See the ContextInitalizer documentation for an example of usage.
+When running within a ContextInitializer, the _varlistid_ variable provides the id of the variable list currently under consideration. See the [ContextInitializer](https://github.com/ChrisLMerrill/muse/wiki/More-Test-Assets#context-initializers) docs for an example of usage.

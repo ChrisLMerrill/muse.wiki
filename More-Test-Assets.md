@@ -33,13 +33,13 @@ Finally, assign a step and it's children
     ...
 
 
-There are several examples in the /examples folder of the distribution.
+There are several examples in the [Muse Examples](https://github.com/ChrisLMerrill/muse-examples) project.
 
 Most of complexity of a test is in the steps it contains, so see the [[Step Reference|Step-Reference]] and [[Value Source Reference|Value-Source-Reference]] for more on configuring tests.
 
 # Test Suite
 
-A test suite makes it easy to run a group of tests sequentially with a single command. The simplest form of test suite simply contains the ids of the tests to run. This example comes from the muse /examples folder:
+A test suite makes it easy to run a group of tests sequentially with a single command. The simplest form of test suite simply contains the ids of the tests to run. This example comes from the [Muse Examples](https://github.com/ChrisLMerrill/muse-examples) project:
 
     { "type": "suite_of_ids",
       "testIds": [
@@ -65,7 +65,7 @@ This type of suite takes the id of a single test and an array of parameter sets 
 
 # Macro & Function
 
-Macros and functions are custom steps developed for the project to allow re-use of the same test logic in multiple tests. They are declared much like a test: they have a type-id (`macro` or `function`) and a [[Step|Step-Reference]] but no `defaultVariables` parameter.  See the /examples folder.
+Macros and functions are custom steps developed for the project to allow re-use of the same test logic in multiple tests. They are declared much like a test: they have a type-id (`macro` or `function`) and a [[Step|Step-Reference]] but no `defaultVariables` parameter.  See the [Muse Examples](https://github.com/ChrisLMerrill/muse-examples) project. 
 
 # Web Page
 

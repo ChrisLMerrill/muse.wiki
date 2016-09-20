@@ -20,8 +20,8 @@ The environment system variable (_env_) provides access to the local environment
 
 1. vars - a name/value pair mapping of the environment variables provided by the parent process
 2. props - a name/value pair mapping of the Java properties (System.getProperties())
-3. username - the username (as passed as a Java system property _user.name_
-4. hostname - the username (as passed as an environment variable: _COMPUTERNAME_ on Windows, _HOSTNAME_ on linux
+3. username - the username, as passed as a Java system property _user.name_
+4. hostname - the hostname, as passed by these environment variables: _COMPUTERNAME_ on Windows, _HOSTNAME_ on Unix/Linux/MacOS
 
 With the _vars_ and _props_ properties of the _env_ variable, individual values can be accessed with a Property Source.
 

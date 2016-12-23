@@ -1,10 +1,10 @@
-# What are Test Assets?
+# What are Test Resources?
 
-Test Assets are the things we create to run tests. They are files in the project folder. In the Muse codebase, they are also called project resources.
+Test Resources are the things we create to run tests. They are files in the project folder. 
 
 # Test
 
-A test is the most common asset in Muse projects. 
+A test is the most common resource in Muse projects. 
 
 The JSON file for a test contains:
 
@@ -106,7 +106,7 @@ Configuration of a context initializer currently supports injecting values from 
 
 # Browser Capabilities
 
-This asset is used to create the DesiredCapabilites object that is passed to WebDriver when starting a browser. This example chooses any available Chrome browser:
+This resource is used to create the DesiredCapabilites object that is passed to WebDriver when starting a browser. This example chooses any available Chrome browser:
 
     { "type":"selenium-capabilities",
       "capabilities": {

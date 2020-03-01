@@ -21,9 +21,9 @@ Muse was designed with these principles in mind:
 
 Well, what you want to do?
 
-## I want to build tests
+## I want to build automation
 
-If you want to build and debug tests in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the [documentation](http://museide.wikidot.com/).
+If you want to build and debug tasks in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the [documentation](http://museide.wikidot.com/).
 
 Also, see the [[Step Reference Guide|Step-Reference]] and [[Value Source Reference Guide|Value-Source-Reference]].
 

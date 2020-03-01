@@ -4,7 +4,7 @@
 * [[Value Source Reference|Value-Source-Reference]]
 * [[More Project Resources|More-Project-Resources]]
 * [[Selenium WebDriver API Coverage|Selenium-WebDriver-API-Coverage]]
-* [[Deploying Muse Tests|Deploying-Muse-Tests]]
+* [[Deploying Muse Tests|Deploying-Muse-Tasks]]
 * [[Extending Muse|Extending-Muse]]
 * [[Developer and Contributor Guide|Developer-and-Contributor-Guide]]
 * [[Convert SeleniumIDE Tests|Convert-SeleniumIDE-Tests]]

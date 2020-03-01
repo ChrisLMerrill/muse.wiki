@@ -2,7 +2,7 @@
 * [[Download|Download]]
 * [[Step Reference|Step-Reference]]
 * [[Value Source Reference|Value-Source-Reference]]
-* [[More Project Resources|More-Test-Resources]]
+* [[More Project Resources|More-Project-Resources]]
 * [[Selenium WebDriver API Coverage|Selenium-WebDriver-API-Coverage]]
 * [[Deploying Muse Tests|Deploying-Muse-Tests]]
 * [[Extending Muse|Extending-Muse]]

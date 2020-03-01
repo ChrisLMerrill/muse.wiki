@@ -3,8 +3,8 @@
 Simply put, a Value Source provides a value to something else.  Sources are used to:
 * configure behavior of steps
 * configure behavior of other value sources
-* pass parameters to a test
-* provide default values for test parameters
+* pass parameters to a task
+* provide default values for task parameters
 
 # What Sources Are Available?
 

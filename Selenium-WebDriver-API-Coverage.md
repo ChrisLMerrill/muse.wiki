@@ -1,20 +1,20 @@
 This table lists the Selenium APIs that need to be supported before Muse is considered to have full coverage of the API. Each section has a % indicating coverage of that section. Sections are listed roughly in order of perceived importance.
 
-|>>> 57%| WebDriver |
+|>>> 86%| WebDriver |
 | :--: | ------
 | X |findElement |
-| |findElements |
+| X |findElements |
 | X |getPageSource |
 | X |getCurrentUrl |
 | X |getTitle |
-| |getWindowHandle |
+| X |getWindowHandle |
 | |getWindowHandles |
-|>>> 25%| Navigate |
+|>>> 100%| Navigate |
 | X |get/to(url) |
-| |back |
-| |forward |
-| |refresh |
-|>>> 40%| WebElement |
+| X |back |
+| X |forward |
+| X |refresh |
+|>>> 53%| WebElement |
 | X |clear |
 | X |click |
 | |findElement |
@@ -24,10 +24,10 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |getLocation |
 | |getSize |
 | |getTagName |
-| |getText |
+| X |getText |
 | X |isDisplayed |
 | X |isEnabled |
-| |isSelected |
+| X |isSelected |
 | X |sendKeys |
 | X |submit |
 |>>> 57%|By |
@@ -39,18 +39,18 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |PartialLinkText |
 | |TagName |
 | X |XPath |
-|>>> 0%|Select |
+|>>>55%|Select |
 | |deselectAll |
-| |deselectByIndex |
-| |deselectByValue |
-| |deselectByVisibleText |
+| X |deselectByIndex |
+| X |deselectByValue |
+| X |deselectByVisibleText |
 | |getAllSelectedOptions |
 | |getFirstSelectedOptions |
 | |getOptions |
 | |isMultiple |
-| |selectByIndex |
-| |selectByValue |
-| |selectByVisibleText |
+| X |selectByIndex |
+| X |selectByValue |
+| X |selectByVisibleText |
 |>>> 0%|Expected Conditions |
 | |alertIsPresent |
 | |elementSelectionStateToBe |
@@ -69,40 +69,40 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |titleIs |
 | |visibilityOf |
 | |visibilityOfAllElements |
-|>>> 0%|Alert |
-| |accept |
+|>>> 80%|Alert |
+| X |accept |
 | |authenticate |
-| |dismiss |
-| |getText |
-| |sendKeys |
-|>>> 0%|Window |
+| X |dismiss |
+| X |getText |
+| X |sendKeys |
+|>>> 60%|Window |
 | |getPosition |
 | |getSize |
-| |setSize |
-| |setPosition |
-| |maximize |
+| X |setSize |
+| X |setPosition |
+| X |maximize |
 |>>> 0%|Timeouts |
 | |implicitlyWait |
 | |pageLoadTimeout |
 | |setScriptTimeout |
 |>>> 0%|Logs |
 | |get |
-|>>> 0%|Target (switchTo) |
+|>>> 88%|Target (switchTo) |
 | |activeElement |
-| |alert |
-| |defaultContent |
-| |frame(i) |
-| |frame(name) |
-| |frame(element) |
-| |parentFrame |
-| |window |
+| X |alert |
+| X |defaultContent |
+| X |frame(i) |
+| X |frame(name) |
+| X |frame(element) |
+| X |parentFrame |
+| X |window |
 |>>> 0%|Options |
 | |addCookies |
 | |deleteAllCookies |
 | |deleteCookieNamed |
 | |getCookieNamed |
 | |getCookies |
-|>>> 0%|Actions API |
+|>>> 9%|Actions API |
 | |ButtonRelease |
 | |Click |
 | |ClickAndHold |
@@ -110,7 +110,7 @@ This table lists the Selenium APIs that need to be supported before Muse is cons
 | |DoubleClick |
 | |KeyDown |
 | |KeyUp |
-| |MoveMouse |
+| X |MoveMouse |
 | |MoveToOffset |
 | |Pause |
 | |SendKeys |

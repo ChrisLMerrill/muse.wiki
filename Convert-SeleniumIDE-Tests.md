@@ -1,4 +1,4 @@
-Muse includes a command to convert a SeleniumIDE test into a Muse test. 
+Muse includes a command to convert a SeleniumIDE test into a Muse task. 
 
 Coverage of the SeleniumIDE command set is extremely limited at this time. See the [[Selenium IDE Coverage|Selenium+IDE+Coverage]] page for details.
 

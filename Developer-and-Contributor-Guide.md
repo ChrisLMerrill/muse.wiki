@@ -39,13 +39,13 @@ From there, you can run `muse` or `muse.bat` from the /bin folder.
 
 The Muse project is divided into 4 sub-projects:
 
-**core** contains most of the goodies that are not specific to Selenium / WebDriver. This includes project I/O, data models, test runners and events as well as the built-in steps and value sources.
+**core** contains most of the goodies that are not specific to Selenium / WebDriver. This includes project I/O, data models, task runners and events as well as the built-in steps and value sources.
 
 **commandline** contains the launcher for the command-line interface. The individual commands, however, are in their related packages and registered as services that the Launcher finds via the Java Service API.
 
 **selenium** Everything specific to the Selenium 2 / WebDriver APIs.
 
-**seleniumide** contains support for converting SeleniumIDE tests into Muse tests.
+**seleniumide** contains support for converting SeleniumIDE tests into Muse tass.
 
 #How do I contribute my changes?
 

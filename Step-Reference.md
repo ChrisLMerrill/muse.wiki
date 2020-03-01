@@ -1,8 +1,8 @@
 # What is a step?
 
-A _Step_ is the basic unit of function in a test. A test executes one or more steps. 
+A _Step_ is the basic unit of function in a task. A task executes one or more steps. 
 
-If any steps in a test fail, the test fails.
+If any steps in a task fail, the task fails.
 
 # What Steps Are Available?
 

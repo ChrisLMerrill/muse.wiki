@@ -1,6 +1,6 @@
 # Why?
 
-Is Muse missing something you need to get your testing done?  No problem...Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
+Is Muse missing something you need to get your automation working?  No problem...Muse was specifically designed to be easy to extend and automatically load your custom extensions into your projects. Let's take a look.
 
 # Development environment requirements and setup
 
@@ -26,10 +26,10 @@ The muse-examples project contains an environment for building custom extensions
 
 After you understand the examples, the best way to learn more is to look at the source of existing implementations.
 
-For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/musetest/selenium/`.
+For Selenium / WebDriver steps and sources, look in the `selenium` sub-project, in `src/main/java/org/museautomation/selenium/`.
 
-For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/musetest/builtins`.
+For steps and sources not related to Selenium, look in the `core` sub-project, in `src/main/java/org/museautomation/builtins`.
 
-Note the extensive use of annotations: These provide seamless, automatic integration into the Muse Test Framework -- command-line help, test runner, reports and the Muse IDE.
+Note the extensive use of annotations: These provide seamless, automatic integration into the Muse AutomationFramework -- command-line help, task runner, reports and the Muse IDE.
 
 Be sure to include a unique `@MuseTypeId("...")`. This uniquely identifies your new step or source type within the project. To prevent future collisions with built-in Muse implementations, prefix your IDs with a unique identifier e.g. @MuseTypeId("com.mydomain.MyCustomStep").

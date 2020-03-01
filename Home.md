@@ -1,23 +1,21 @@
-# Muse Test Framework
+# Muse Automation Framework
 
-Muse executes a workflow assembled from individual steps, which are modeled in data rather than code. The primary use case is testing web applications by automating a browser with Selenium / WebDriver.
+Muse executes a task (workflow) assembled from individual steps, which are modeled in data rather than code. A common use case is creating automated tests for web applications by automating a browser with Selenium / WebDriver.
 
 Muse was designed with these principles in mind:
-* tests should be developed primarily by testers
-* writing code to automate tests should an occasional solution to sticky problems, rather than a constant necessity
-* a testing tool should be easy to extend with custom capabilities
-* re-use of test logic and reducing replication of both data and code are critical to reducing the maintenance cost of automated test suites
-* test tools should integrate easily into agile development practices and CI build systems
+* tasks should be developed primarily by non-coders
+* writing code to automate tasks should be an occasional solution to sticky problems, rather than a constant necessity
+* an automation tool should be easy to extend with custom capabilities
+* re-use of task logic and reducing replication of both data and code are critical to reducing the maintenance cost of automated tasks
+* automation development tools should integrate easily into agile development practices and CI build systems
 * open data formats increase value and reduce risk
-
-> Note: The Muse project is in the early stages...which means it is still in heavy development and has limited coverage of the WebDriver API. See the [[API Coverage map|Selenium-WebDriver-API-Coverage]].
 
 ## What do I get?
 
 [Downloading the distribution](http://ide4selenium.com/#/download) gives you the ability to:
-* integrate Muse tests into your build / CI server
-* convert SeleniumIDE tests into Muse tests
-* run Muse tests and test suites from a command-line interface
+* integrate Muse automation into your build / CI server
+* convert SeleniumIDE tests into Muse tasks
+* run Muse tasks and task suites from a command-line interface
 
 # How do I get started?
 
@@ -25,11 +23,11 @@ Well, what you want to do?
 
 ## I want to build tests
 
-If you want to build and debug tests in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the introduction, here.  !!! LINK !!!
+If you want to build and debug tests in a rich, visual IDE, you should install the (free) Muse IDE, which is built on this project. Take a look at the [documentation](http://museide.wikidot.com/).
 
 Also, see the [[Step Reference Guide|Step-Reference]] and [[Value Source Reference Guide|Value-Source-Reference]].
 
-If you want to work on the command line and build tests by hand in a text editor:
+If you want to work on the command line and build tasks by hand in a text editor:
 
 1. download and unzip this distribution
 2. from a command-line, `cd` to the <muse>/examples folder and run muse like this:
@@ -38,33 +36,33 @@ If you want to work on the command line and build tests by hand in a text editor
 
 ## I want to develop custom steps or value sources
 
-Download either this distribution or the Muse IDE and then read the [[Extending Muse|Extending-Muse]] guide.
+Download either this distribution or the MuseIDE and then read the [[Extending Muse|Extending-Muse]] guide.
 
-## I want to run my tests in our build system, test harness or CI server.
+## I want to run my tasks in our build system, test harness or CI server.
 
-Download this distribution and read the [[Deploying Muse Tests|Deploying-Muse-Tests]] guide.
+Download this distribution and read the [[Deploying Muse Tasks|Deploying-Muse-Tests]] guide.
 
 # How does Muse work?
 
 ## Project Goals
 
 To better understand what follows, it is worth taking a moment to explain the goals of the project:
-* Support higher-level tooling designed to reduce the difficulty of test construction 
-* Encourage re-use within test assets 
-* Decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and Selenium Builder)
+* Support higher-level tooling designed to reduce the difficulty of constructing automation
+* Encourage re-use within automation assets 
+* Decreasing long-term maintenance cost compared to similar tools (e.g. SeleniumIDE and TestProject)
 * Easily extended via Java (and eventually Javascript)
 * Open text formats and file layouts friendly to version control systems
 * Command-line interfaces for convenient integration with agile processes and continuous-integration build systems
 * Free and open with business-friendly Apache2 license
 
-## Tests
+## Tasks
 
-Tests are modeled as a series of steps. A step may perform a trivially simple operation, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
+Tasks are modeled as a series of steps. A step may perform a trivially simple operation, such as incrementing a variable or writing a message to a log. Or it may wrap a lot of functionality, such as starting up an instance of a browser and connecting to it via WebDriver.
 
-Each test executes a single step, which will nearly always be a compound step. This one contains three sub-steps:
+Each task executes a single step, which will nearly always be a compound step. This one contains three sub-steps:
 
     {
-    "type": "steppedtest",
+    "type": "steppedtask",
     "step": { "type": "compound",
       "children": [
         { step 1... },
@@ -74,9 +72,9 @@ Each test executes a single step, which will nearly always be a compound step. T
       }
     }
 
-Steps can be nested as deep as necessary to accomplish the test goals.
+Steps can be nested as deep as necessary to accomplish the task goals.
 
-> Note: while JSON is the default format, all parsing of project resources happens in a extensible factory layer. Support for other formats is expected - for example: CSV or ODS formats for providing test parameters in a row-and-column tabular format.
+> Note: while JSON is the default format, all parsing of project resources happens in a extensible factory layer. Support for other formats is expected - for example: CSV or ODS formats for providing task parameters in a row-and-column tabular format.
 
 ## Steps
 
@@ -90,7 +88,7 @@ In addition, each step has a type (required) and optional named _value sources_ 
           } 
         }
 
-Note: this format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic test generators or a visual IDE. Human readability was a minor concern.
+Note: this format is designed to be flexible, easy to parse and easy to manipulate with other tools, such as automatic task generators or a visual IDE. Human readability was a minor concern.
 
 ## Value Sources
 
@@ -107,4 +105,4 @@ Similar to steps, value sources may be very simple, such as a constant or state 
       }
     }
 
-There are many other test assets modeled in Muse, such as macros, functions, pages, browser. Learn more about them on the [[More Test Assets|More-Test-Assets]] page.
+There are many other automation assets modeled in Muse, such as macros, functions, pages, browser. Learn more about them on the [[More Task Assets|More-Test-Assets]] page.

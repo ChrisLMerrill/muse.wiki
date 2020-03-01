@@ -10,7 +10,7 @@ Many system variables have multiple properties that can be accessed, such as the
 
 # Custom system variables
 
-To provide a custom system variable in a project, implement the SystemVariableProvider interface. See the implementors in the same package as examples.
+To provide a custom system variable in a project, implement the SystemVariableProvider interface. For examples, see the implementors in the same package.
 
 # Muse system variables
 

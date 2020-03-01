@@ -1,6 +1,6 @@
-# What are Task Resources?
+# What are Project Resources?
 
-Task Resources are the things we create to run tasks. They are files in the project folder. 
+Project Resources are the things we create to build and support automation. They are files in the project folder. 
 
 # Task
 
